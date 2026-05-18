@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+env/
+
+# Model weights (large binary files)
+models/*.pt
+models/*.onnx
+
+# Output files
+outputs/
+uploads/
+
+# OS
+.DS_Store
+Thumbs.db

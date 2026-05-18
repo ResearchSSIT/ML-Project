@@ -1,0 +1,19 @@
+# Core ML / CV
+ultralytics>=8.0.0
+easyocr>=1.7.0
+opencv-python>=4.8.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# BotSORT tracker dependency (bundled with ultralytics but listed for clarity)
+lapx>=0.5.2
+
+# API server
+fastapi[standard]>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+
+# Data
+pandas>=2.0.0
+Pillow>=10.0.0
+numpy>=1.24.0
